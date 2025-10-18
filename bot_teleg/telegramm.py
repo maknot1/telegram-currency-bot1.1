@@ -1,6 +1,5 @@
 import telebot
 import requests
-import time
 from config import TOKEN
 from crypto import get_top_cryptos, get_price
 from values import SUPPORTED, convert
@@ -124,9 +123,3 @@ def handle_message(message):
 if __name__ == "__main__":
     bot.polling(none_stop=True)
 
-while True:
-        try:
-            bot.infinity_polling(timeout=60, long_polling_timeout=5)
-        except Exception as e:
-            print("⚠️ Error:", e)
-            time.sleep(5)
