@@ -8,6 +8,7 @@ from Exception import APIException
 
 bot = telebot.TeleBot(TOKEN)
 
+crypto_list = []
 
 # --- Команда /start ---
 @bot.message_handler(commands=['start'])
